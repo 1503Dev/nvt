@@ -1,0 +1,166 @@
+id,zh-hans,en
+app.description,Node.js 版本管理器,Node.js version manager
+archive.archive.contains.a.path.outside,压缩包中包含越界路径: %s,archive contains a path outside the destination: %s
+archive.archive.contains.an.absolute.path,压缩包中包含非法绝对路径: %s,archive contains an absolute path: %s
+archive.failed.to.create.symlink,创建符号链接 %s 失败,failed to create symlink %s
+archive.failed.to.extract,解压 %s 失败,failed to extract %s
+config.failed.to.create.config.directory,创建配置目录失败,failed to create config directory
+config.failed.to.parse.config,解析配置 %s 失败,failed to parse config %s
+config.failed.to.read.config,读取配置 %s 失败,failed to read config %s
+config.failed.to.save.config,保存配置 %s 失败,failed to save config %s
+config.failed.to.write.config,写入配置失败,failed to write config
+deb.deb.file.contains.no.data,deb 文件中没有 data.tar,deb file contains no data.tar
+deb.failed.to.extract.deb.data,解压 deb 数据失败,failed to extract deb data
+deb.failed.to.read.deb.file,读取 deb 文件失败,failed to read deb file
+deb.invalid.deb.file.bad.member,deb 文件格式错误: 无效的成员大小 %q,invalid deb file: bad member size %q
+deb.is.not.a.valid.deb,%s 不是有效的 deb 文件,%s is not a valid deb file
+deb.unsupported.deb.data.compression,不支持的 deb 数据压缩格式: %s,unsupported deb data compression: %s
+dns.fallback.dns.also.failed,备用 DNS 也失败,fallback DNS also failed
+dns.no.dns.server.is.available,没有可用的 DNS 服务器,no DNS server is available
+download.downloading,下载中 %s,downloading %s
+download.downloading.5.1f,下载中 %5.1f%%  %s / %s,downloading %5.1f%%  %s / %s
+download.failed.to.download,下载 %s 失败,failed to download %s
+download.failed.to.download.http,下载 %s 失败: HTTP %s,failed to download %s: HTTP %s
+download.failed.to.fetch.the.node,获取 Node.js 版本列表失败,failed to fetch the Node.js version list
+download.failed.to.parse.the.node,解析 Node.js 版本列表失败,failed to parse the Node.js version list
+download.is.not.in.the.version,版本列表中没有 %s,%s is not in the version list
+download.no.stable.release.found.in,版本列表中没有找到稳定的 %s 版本,no stable %s release found in the version list
+download.request.to.failed.http,请求 %s 失败: HTTP %s,request to %s failed: HTTP %s
+download.verification.failed.sha256.mismatch.for,校验失败: %s 的 sha256 不匹配 (期望 %s，实际 %s),"verification failed: sha256 mismatch for %s (expected %s, got %s)"
+download.version.must.not.be.empty,版本号不能为空,version must not be empty
+download.version.not.found.check.the,找不到版本 %q，请检查版本号或使用 latest/lts,version %q not found; check the version or use latest/lts
+download.warning.could.not.fetch.checksums,"警告: 无法获取校验文件，跳过校验: %v
+","warning: could not fetch checksums, skipping verification: %v
+"
+download.warning.is.not.in.the,"警告: 校验文件中没有 %s，跳过校验
+","warning: %s is not in the checksum file, skipping verification
+"
+help.help,显示上下文相关的帮助。,Show context-sensitive help.
+help.install,"安装 Node.js 版本 (latest, lts, 22, v22.1.0)","Install Node.js versions (latest, lts, 22, v22.1.0)"
+help.install.version,Node.js 版本，可一次指定多个，支持范围,Node.js version(s); accepts ranges
+help.list,列出已安装的版本,List installed versions
+help.proxy,代理地址（http://、https://、socks5://、socks5h://）,"Proxy URL (http://, https://, socks5://, socks5h://)"
+help.uninstall,卸载 Node.js 版本,Uninstall Node.js versions
+help.uninstall.version,版本或范围，可一次指定多个,Version or range; may be repeated
+help.use,设置默认 Node.js 版本,Set the default Node.js version
+help.use.version,版本或范围: 22、26.5、=26、>26、<=26.11.*、lts,"Version or range: 22, 26.5, =26, >26, <=26.11.*, lts"
+help.version,显示 nvt 版本,Show the nvt version
+install.available.versions,可用版本: %s,available versions: %s
+install.default.node.js.version.set,"默认 Node.js 版本已切换为 %s
+","Default Node.js version set to %s
+"
+install.download.url,"下载地址: %s
+","Download URL: %s
+"
+install.failed.to.clean.up.the,清理旧目录 %s 失败,failed to clean up the old directory %s
+install.failed.to.create.a.temporary,创建临时目录失败,failed to create a temporary directory
+install.failed.to.create.the.versions,创建版本目录失败,failed to create the versions directory
+install.failed.to.move.to,移动到 %s 失败,failed to move to %s
+install.failed.to.remove,删除 %s 失败,failed to remove %s
+install.incompatible.with.this.system,  (与当前系统不兼容),  (incompatible with this system)
+install.installation.directory.missing,  (安装目录缺失),  (installation directory missing)
+install.installed.node.js.versions,已安装的 Node.js 版本:,Installed Node.js versions:
+install.installed.versions,已安装版本: %s,installed versions: %s
+install.installing.node.js,"正在安装 Node.js %s
+","Installing Node.js %s
+"
+install.message,"
+默认版本: %s
+","
+Default version: %s
+"
+install.message.2,"
+当前没有默认版本，运行: nvt use <版本>","
+There is no default version. Run: nvt use <version>"
+install.no.installed.version.is.compatible,"没有与当前系统兼容的已安装版本
+不兼容版本: %s
+运行: nvt install %s","no installed version is compatible with this system
+incompatible versions: %s
+Run: nvt install %s"
+install.no.lts.version.is.installed,没有已安装的 LTS 版本,no LTS version is installed
+install.no.lts.version.is.installed.2,没有已安装的 LTS 版本，运行: nvt install lts,no LTS version is installed yet. Run: nvt install lts
+install.no.node.js.version.is,未安装任何 Node.js 版本，运行: nvt install %s,no Node.js version is installed yet. Run: nvt install %s
+install.no.node.js.version.is.2,未安装任何 Node.js 版本,No Node.js version is installed
+install.node.js.installed,"Node.js %s 安装完成: %s
+","Node.js %s installed: %s
+"
+install.node.js.is.already.installed,"Node.js %s 已安装
+","Node.js %s is already installed
+"
+install.none,(无),(none)
+install.set.as.the.default.version,"已自动设为默认版本
+","Set as the default version
+"
+install.the.archive.does.not.contain,安装包中缺少 node 可执行文件，安装失败,the archive does not contain the node executable; installation failed
+install.the.node.js.installation.is,Node.js %s 的安装目录不完整 (%s)，请重新安装: nvt install %s,the Node.js %s installation is incomplete (%s). Reinstall with: nvt install %s
+install.there.is.no.default.version,"当前没有默认版本，请运行: nvt use <版本>
+","There is no default version. Run: nvt use <version>
+"
+install.try.nvt.install.latest,可使用: nvt install latest,Try: nvt install latest
+install.uninstalled.node.js,"已卸载 Node.js %s
+","Uninstalled Node.js %s
+"
+install.warning.could.not.determine.whether,"警告: 无法确认 Node.js %s 是否为 LTS: %v
+","warning: could not determine whether Node.js %s is LTS: %v
+"
+nvtm.install.usage,用法: nvt install <版本> [版本...],usage: nvt install <version> [version...]
+nvtm.uninstall.usage,用法: nvt uninstall <版本> [版本...],usage: nvt uninstall <version> [version...]
+platform.arch,架构 ,arch 
+platform.node.js.has.no.official,Node.js 官方不提供当前平台的支持: ,Node.js has no official build for this platform: 
+platform.os,系统 ,OS 
+proxy.invalid,无效的代理 %q: %v,invalid proxy %q: %v
+range.invalid.installed.version,无效的已安装版本 %q,invalid installed version %q
+range.invalid.prerelease.identifier,预发布版本号 %q 格式错误,invalid prerelease identifier %q
+range.invalid.range.end,无效的版本区间终点 %q,invalid range end %q
+range.invalid.range.start,无效的版本区间起点 %q,invalid range start %q
+range.invalid.version,版本号 %q 格式错误,invalid version %q
+range.invalid.version.constraint,无效的版本约束 %q,invalid version constraint %q
+range.invalid.version.range,无效的版本区间 %q,invalid version range %q
+range.no.version.components.may.follow,通配符后不能再出现数字: %q,no version components may follow a wildcard: %q
+range.prerelease.identifier.must.not.be,预发布版本号为空,prerelease identifier must not be empty
+range.prerelease.versions.must.be.written,预发布版本必须写完整 x.y.z-pre: %q,prerelease versions must be written as x.y.z-pre: %q
+range.unsupported.version.operator,不支持的版本运算符 %q,unsupported version operator %q
+range.version.constraint.must.not.be,版本约束不能为空,version constraint must not be empty
+shim.cli.not.found,找不到 %s CLI: %s,%s CLI not found: %s
+shim.no.default.node.js.version,尚未设置默认 Node.js 版本，运行: nvt use <版本>,no default Node.js version is set. Run: nvt use <version>
+shim.no.node.js.version.is,尚未安装任何 Node.js 版本，运行: nvt install latest,no Node.js version is installed yet. Run: nvt install latest
+shim.node.executable.not.found,找不到 node 可执行文件: %s,node executable not found: %s
+shim.node.js.version.to.use,本次运行使用的 Node.js 版本,Node.js version to use for this run
+shim.nvt.failed.to.start,"nvt: 启动 %s 失败: %v
+","nvt: failed to start %s: %v
+"
+shim.nvt.use.requires.a.version,--nvt-use 缺少版本号,--nvt-use requires a version
+shim.unknown.shim.mode,未知的 shim 模式: %s,unknown shim mode: %s
+shim.unrecognized.program.name.rename.nvti,无法识别的程序名 %q：请把 nvti 重命名为 node、npm 或 npx,"unrecognized program name %q: rename nvti to node, npm or npx"
+termux.failed.to.fetch.the.termux,获取 Termux 软件源索引失败,failed to fetch the Termux repository index
+termux.installing.node.js.from.the,"正在从 Termux 软件源安装 Node.js %s (bionic)
+","Installing Node.js %s from the Termux repository (bionic)
+"
+termux.internal.error.cannot.match.termux,内部错误: 无法匹配 Termux 包 %s,internal error: cannot match Termux package %s
+termux.invalid.termux.package.path,无效的 Termux 包路径: %q,invalid Termux package path: %q
+termux.no.npm.package.in,%s 中没有 npm 包,no npm package in %s
+termux.no.termux.repository.is.available,没有可用的 Termux 软件源,no Termux repository is available
+termux.node.js.termux.bionic.installed,"Node.js %s (Termux/bionic) 安装完成: %s
+","Node.js %s (Termux/bionic) installed: %s
+"
+termux.release.type.lts.nodejs.lts,"版本类型: LTS (nodejs-lts)
+","Release type: LTS (nodejs-lts)
+"
+termux.repository,"软件源: %s
+","Repository: %s
+"
+termux.set.as.the.default.version,"已设为默认版本
+","Set as the default version
+"
+termux.termux.bionic.node.js.is,"Termux/bionic Node.js %s 已安装
+","Termux/bionic Node.js %s is already installed
+"
+termux.the.termux.nodejs.package.does,Termux nodejs 包中缺少 node 可执行文件,the Termux nodejs package does not contain the node executable
+termux.the.termux.npm.package.does,Termux npm 包中缺少 npm-cli.js,the Termux npm package does not contain npm-cli.js
+termux.the.termux.repository.cannot.satisfy,Termux 软件源无法满足 %q（可用: %s）,the Termux repository cannot satisfy %q (available: %s)
+termux.the.termux.repository.does.not,Termux 软件源不支持当前架构: %s,the Termux repository does not support this architecture: %s
+termux.the.termux.repository.has.no,Termux 软件源中没有 nodejs/nodejs-lts 包,the Termux repository has no nodejs/nodejs-lts package
+termux.the.termux.repository.has.no.2,Termux 软件源中没有 nodejs-lts 包，无法安装 LTS,the Termux repository has no nodejs-lts package; cannot install LTS
+termux.verification.failed.sha256.mismatch.for,校验失败: %s 的 sha256 不匹配,verification failed: sha256 mismatch for %s
+version.no.installed.version.satisfies,没有已安装版本满足约束 %q,no installed version satisfies %q
+version.no.node.js.versions.are,没有已安装的 Node.js 版本,no Node.js versions are installed
